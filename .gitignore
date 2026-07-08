@@ -1,0 +1,22 @@
+# === Virtual Environments ===
+.venv/
+venv/
+env/
+
+# === Python Caches & Bytecode ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === IDEs & Editors ===
+.vscode/
+.idea/
+*.swp
+
+# === OS Temporary Files ===
+.DS_Store
+Thumbs.db
+
+# === Environment Variables (Secrets) ===
+.env
